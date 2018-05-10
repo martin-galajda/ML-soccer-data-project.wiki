@@ -1,1 +1,1 @@
-ss
+"Goal example":https://github.com/martinGalajdaSchool/ML-soccer-data-project/wiki/XML-goal/
