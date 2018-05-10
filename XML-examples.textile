@@ -1,1 +1,2 @@
-"Goal example":https://github.com/martinGalajdaSchool/ML-soccer-data-project/wiki/XML-goal/
+"Goal example":https://github.com/martinGalajdaSchool/ML-soccer-data-project/wiki/XML-example-goal/
+"Goal example":https://github.com/martinGalajdaSchool/ML-soccer-data-project/wiki/XML-example-goal/
