@@ -1,2 +1,4 @@
 "Goal example":https://github.com/martinGalajdaSchool/ML-soccer-data-project/wiki/XML-example-goal/
-"Goal example":https://github.com/martinGalajdaSchool/ML-soccer-data-project/wiki/XML-example-goal/
+"Shoton example":https://github.com/martinGalajdaSchool/ML-soccer-data-project/wiki/XML-example-shoton/
+"Shotoff example":https://github.com/martinGalajdaSchool/ML-soccer-data-project/wiki/XML-example-shotoff/
+"Foulcommit example":https://github.com/martinGalajdaSchool/ML-soccer-data-project/wiki/XML-example-foulcommit/
