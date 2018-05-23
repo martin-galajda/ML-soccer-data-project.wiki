@@ -4,7 +4,7 @@
 
 [Thesis addressing soccer predictions model](https://brage.bibsys.no/xmlui/bitstream/handle/11250/2352708/13619_FULLTEXT.pdf?sequence=1)
 
-[Paper 1](https://www.google.es/maps/place/Laberint+d'Horta+Park/@41.4402362,2.1457979,15z/data=!4m5!3m4!1s0x0:0xddcd3164482e2203!8m2!3d41.4402362!4d2.1457979)
+[Paper 1](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.144.244&rep=rep1&type=pdf)
 
 [Paper 2](https://link.springer.com/chapter/10.1007/978-3-540-77554-6_17)
 
